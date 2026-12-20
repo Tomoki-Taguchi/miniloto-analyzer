@@ -74536,8 +74536,18 @@
     "predicted_round": 1417,
     "data_up_to_round": 1416,
     "generated_at": "2026-12-08T21:56:10.195258",
-    "actual": null,
-    "verified": false,
+    "actual": {
+      "numbers": [
+        4,
+        9,
+        21,
+        22,
+        25
+      ],
+      "bonus": 28,
+      "date": "2026-12-15"
+    },
+    "verified": true,
     "predictions_by_period": {
       "100": {
         "label": "直近100回",
@@ -74655,9 +74665,11 @@
               "sum_std": 18.8,
               "sum_range": "67〜105"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 1,
+            "matched_numbers": [
+              22
+            ],
+            "bonus_matched": false
           },
           "frequency_heavy": {
             "mode_name": "出現頻度重視",
@@ -74770,9 +74782,9 @@
               "sum_std": 18.8,
               "sum_range": "67〜105"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "pull_heavy": {
             "mode_name": "引っ張り重視",
@@ -74885,9 +74897,9 @@
               "sum_std": 18.8,
               "sum_range": "67〜105"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "zone_balanced": {
             "mode_name": "数字帯バランス重視",
@@ -75000,9 +75012,12 @@
               "sum_std": 18.8,
               "sum_range": "67〜105"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              22,
+              25
+            ],
+            "bonus_matched": false
           },
           "pair_heavy": {
             "mode_name": "ペア重視",
@@ -75115,9 +75130,9 @@
               "sum_std": 18.8,
               "sum_range": "67〜105"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "ml_heavy": {
             "mode_name": "AI(RF+LSTM)重視",
@@ -75230,9 +75245,11 @@
               "sum_std": 18.8,
               "sum_range": "67〜105"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 1,
+            "matched_numbers": [
+              21
+            ],
+            "bonus_matched": false
           }
         }
       },
@@ -75352,9 +75369,12 @@
               "sum_std": 19.4,
               "sum_range": "63〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              4,
+              21
+            ],
+            "bonus_matched": false
           },
           "frequency_heavy": {
             "mode_name": "出現頻度重視",
@@ -75467,9 +75487,12 @@
               "sum_std": 19.4,
               "sum_range": "63〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              4,
+              21
+            ],
+            "bonus_matched": false
           },
           "pull_heavy": {
             "mode_name": "引っ張り重視",
@@ -75582,9 +75605,9 @@
               "sum_std": 19.4,
               "sum_range": "63〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "zone_balanced": {
             "mode_name": "数字帯バランス重視",
@@ -75697,9 +75720,12 @@
               "sum_std": 19.4,
               "sum_range": "63〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              4,
+              21
+            ],
+            "bonus_matched": false
           },
           "pair_heavy": {
             "mode_name": "ペア重視",
@@ -75812,9 +75838,11 @@
               "sum_std": 19.4,
               "sum_range": "63〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 1,
+            "matched_numbers": [
+              22
+            ],
+            "bonus_matched": false
           },
           "ml_heavy": {
             "mode_name": "AI(RF+LSTM)重視",
@@ -75927,9 +75955,13 @@
               "sum_std": 19.4,
               "sum_range": "63〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 3,
+            "matched_numbers": [
+              4,
+              9,
+              21
+            ],
+            "bonus_matched": false
           }
         }
       },
@@ -76049,9 +76081,9 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "frequency_heavy": {
             "mode_name": "出現頻度重視",
@@ -76164,9 +76196,9 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "pull_heavy": {
             "mode_name": "引っ張り重視",
@@ -76279,9 +76311,11 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 1,
+            "matched_numbers": [
+              4
+            ],
+            "bonus_matched": false
           },
           "zone_balanced": {
             "mode_name": "数字帯バランス重視",
@@ -76394,9 +76428,9 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "pair_heavy": {
             "mode_name": "ペア重視",
@@ -76509,9 +76543,12 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              4,
+              25
+            ],
+            "bonus_matched": false
           },
           "ml_heavy": {
             "mode_name": "AI(RF+LSTM)重視",
@@ -76624,9 +76661,11 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 1,
+            "matched_numbers": [
+              22
+            ],
+            "bonus_matched": false
           }
         }
       },
@@ -76746,9 +76785,12 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              21,
+              22
+            ],
+            "bonus_matched": false
           },
           "frequency_heavy": {
             "mode_name": "出現頻度重視",
@@ -76861,9 +76903,12 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              4,
+              21
+            ],
+            "bonus_matched": false
           },
           "pull_heavy": {
             "mode_name": "引っ張り重視",
@@ -76976,9 +77021,9 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "zone_balanced": {
             "mode_name": "数字帯バランス重視",
@@ -77091,9 +77136,11 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 1,
+            "matched_numbers": [
+              25
+            ],
+            "bonus_matched": false
           },
           "pair_heavy": {
             "mode_name": "ペア重視",
@@ -77206,9 +77253,9 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "ml_heavy": {
             "mode_name": "AI(RF+LSTM)重視",
@@ -77321,9 +77368,9 @@
               "sum_std": 19.7,
               "sum_range": "62〜102"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           }
         }
       },
@@ -77443,9 +77490,11 @@
               "sum_std": 18.8,
               "sum_range": "62〜100"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 1,
+            "matched_numbers": [
+              21
+            ],
+            "bonus_matched": false
           },
           "frequency_heavy": {
             "mode_name": "出現頻度重視",
@@ -77558,9 +77607,9 @@
               "sum_std": 18.8,
               "sum_range": "62〜100"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "pull_heavy": {
             "mode_name": "引っ張り重視",
@@ -77673,9 +77722,9 @@
               "sum_std": 18.8,
               "sum_range": "62〜100"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "zone_balanced": {
             "mode_name": "数字帯バランス重視",
@@ -77788,9 +77837,12 @@
               "sum_std": 18.8,
               "sum_range": "62〜100"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 2,
+            "matched_numbers": [
+              9,
+              21
+            ],
+            "bonus_matched": false
           },
           "pair_heavy": {
             "mode_name": "ペア重視",
@@ -77903,9 +77955,9 @@
               "sum_std": 18.8,
               "sum_range": "62〜100"
             },
-            "match_count": null,
-            "matched_numbers": null,
-            "bonus_matched": null
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
           },
           "ml_heavy": {
             "mode_name": "AI(RF+LSTM)重視",
@@ -78014,6 +78066,3500 @@
               "odd_even": "3:2",
               "zones": "1-2-2",
               "sum": 87,
+              "avg_sum": 81.0,
+              "sum_std": 18.8,
+              "sum_range": "62〜100"
+            },
+            "match_count": 0,
+            "matched_numbers": [],
+            "bonus_matched": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "predicted_round": 1418,
+    "data_up_to_round": 1417,
+    "generated_at": "2026-12-20T04:38:34.247017",
+    "actual": null,
+    "verified": false,
+    "predictions_by_period": {
+      "100": {
+        "label": "直近100回",
+        "range": "第1318回〜第1417回",
+        "draws": 100,
+        "modes": {
+          "balanced": {
+            "mode_name": "総合予想",
+            "numbers": [
+              1,
+              11,
+              16,
+              28,
+              29
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率31.0%と高頻度。",
+            "reasons": {
+              "1": {
+                "score": 0.5339,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。平均間隔の3.0倍となる15回未出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.7332,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.9652,
+                  "lstm": 0.4184,
+                  "random": 0.6748,
+                  "pair": 0.5385
+                },
+                "monte_carlo_pct": 24.11
+              },
+              "11": {
+                "score": 0.4522,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。全期間出現率17.0%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.0466,
+                  "pull": 0.5692,
+                  "consec": 0.125,
+                  "cycle": 0.5,
+                  "rf": 0.4458,
+                  "lstm": 0.3931,
+                  "random": 0.9108,
+                  "pair": 0.5
+                },
+                "monte_carlo_pct": 17.18
+              },
+              "16": {
+                "score": 0.4861,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し19回未出現（3.4倍の遅延）で出現期待が高い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.2727,
+                  "recent": 0.2727,
+                  "drought": 0.8332,
+                  "pull": 0.0,
+                  "consec": 0.375,
+                  "cycle": 1.0,
+                  "rf": 0.601,
+                  "lstm": 0.1445,
+                  "random": 0.7343,
+                  "pair": 0.4286
+                },
+                "monte_carlo_pct": 21.59
+              },
+              "28": {
+                "score": 0.5249,
+                "top_factor": "cycle",
+                "reason_text": "約2回周期で出現するパターンを検出、次の出現タイミングに該当。全期間出現率22.0%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5909,
+                  "recent": 0.5909,
+                  "drought": 0.2233,
+                  "pull": 0.1231,
+                  "consec": 0.75,
+                  "cycle": 1.0,
+                  "rf": 0.3476,
+                  "lstm": 0.6288,
+                  "random": 0.9757,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 23.21
+              },
+              "29": {
+                "score": 0.6554,
+                "top_factor": "drought",
+                "reason_text": "平均4回間隔に対し15回未出現（3.9倍の遅延）で出現期待が高い。全期間出現率23.0%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6364,
+                  "recent": 0.6364,
+                  "drought": 0.9712,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.4198,
+                  "lstm": 0.728,
+                  "random": 0.6031,
+                  "pair": 0.7143
+                },
+                "monte_carlo_pct": 29.86
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 85,
+              "avg_sum": 85.6,
+              "sum_std": 18.5,
+              "sum_range": "67〜104"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "frequency_heavy": {
+            "mode_name": "出現頻度重視",
+            "numbers": [
+              1,
+              12,
+              24,
+              25,
+              29
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率31.0%と高頻度。",
+            "reasons": {
+              "1": {
+                "score": 0.5312,
+                "top_factor": "freq",
+                "reason_text": "全100回中17回出現（17.0%）と高い出現頻度を記録。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.7332,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.9652,
+                  "lstm": 0.4184,
+                  "random": 0.7757,
+                  "pair": 0.6875
+                },
+                "monte_carlo_pct": 21.95
+              },
+              "12": {
+                "score": 0.4685,
+                "top_factor": "freq",
+                "reason_text": "全100回中17回出現（17.0%）と高い出現頻度を記録。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.2356,
+                  "pull": 0.0,
+                  "consec": 0.125,
+                  "cycle": 1.0,
+                  "rf": 0.3218,
+                  "lstm": 0.3658,
+                  "random": 0.9149,
+                  "pair": 0.5455
+                },
+                "monte_carlo_pct": 17.82
+              },
+              "24": {
+                "score": 0.484,
+                "top_factor": "freq",
+                "reason_text": "全100回中18回出現（18.0%）と高い出現頻度を記録。RF予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4091,
+                  "recent": 0.4091,
+                  "drought": 0.0866,
+                  "pull": 0.4154,
+                  "consec": 1.0,
+                  "cycle": 0.1111,
+                  "rf": 1.0,
+                  "lstm": 0.2406,
+                  "random": 0.7631,
+                  "pair": 0.5714
+                },
+                "monte_carlo_pct": 18.57
+              },
+              "25": {
+                "score": 0.4612,
+                "top_factor": "freq",
+                "reason_text": "全100回中20回出現（20.0%）と高い出現頻度を記録。前回の抽選でも出現。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5,
+                  "recent": 0.5,
+                  "drought": 0.0,
+                  "pull": 1.0,
+                  "consec": 1.0,
+                  "cycle": 0.0,
+                  "rf": 0.2352,
+                  "lstm": 0.2773,
+                  "random": 0.7524,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 21.55
+              },
+              "29": {
+                "score": 0.5369,
+                "top_factor": "freq",
+                "reason_text": "全100回中23回出現（23.0%）と高い出現頻度を記録。平均間隔の3.9倍となる15回未出現。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6364,
+                  "recent": 0.6364,
+                  "drought": 0.9712,
+                  "pull": 0.0,
+                  "consec": 0.875,
+                  "cycle": 1.0,
+                  "rf": 0.4198,
+                  "lstm": 0.728,
+                  "random": 0.2244,
+                  "pair": 0.2222
+                },
+                "monte_carlo_pct": 29.77
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-1-3",
+              "sum": 91,
+              "avg_sum": 85.6,
+              "sum_std": 18.5,
+              "sum_range": "67〜104"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pull_heavy": {
+            "mode_name": "引っ張り重視",
+            "numbers": [
+              3,
+              12,
+              17,
+              25,
+              26
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率31.0%と高頻度。",
+            "reasons": {
+              "3": {
+                "score": 0.5032,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。RF予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.6364,
+                  "recent": 0.6364,
+                  "drought": 0.2959,
+                  "pull": 0.0,
+                  "consec": 0.875,
+                  "cycle": 1.0,
+                  "rf": 0.8394,
+                  "lstm": 0.7904,
+                  "random": 0.7683,
+                  "pair": 0.5294
+                },
+                "monte_carlo_pct": 21.66
+              },
+              "12": {
+                "score": 0.3907,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.2356,
+                  "pull": 0.0,
+                  "consec": 0.125,
+                  "cycle": 1.0,
+                  "rf": 0.3218,
+                  "lstm": 0.3658,
+                  "random": 0.7686,
+                  "pair": 0.75
+                },
+                "monte_carlo_pct": 12.86
+              },
+              "17": {
+                "score": 0.3903,
+                "top_factor": "pull",
+                "reason_text": "直近5回中1回出現しており、連続出現の勢いあり。RF予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3182,
+                  "recent": 0.3182,
+                  "drought": 0.0442,
+                  "pull": 0.3846,
+                  "consec": 0.25,
+                  "cycle": 0.0,
+                  "rf": 0.4364,
+                  "lstm": 0.4232,
+                  "random": 0.922,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 16.15
+              },
+              "25": {
+                "score": 0.6093,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5,
+                  "recent": 0.5,
+                  "drought": 0.0,
+                  "pull": 1.0,
+                  "consec": 1.0,
+                  "cycle": 0.0,
+                  "rf": 0.2352,
+                  "lstm": 0.2773,
+                  "random": 0.6256,
+                  "pair": 0.7333
+                },
+                "monte_carlo_pct": 29.33
+              },
+              "26": {
+                "score": 0.4136,
+                "top_factor": "pull",
+                "reason_text": "直近5回中1回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3182,
+                  "recent": 0.3182,
+                  "drought": 0.0382,
+                  "pull": 0.3846,
+                  "consec": 1.0,
+                  "cycle": 0.0556,
+                  "rf": 0.1878,
+                  "lstm": 0.3432,
+                  "random": 0.5277,
+                  "pair": 0.8
+                },
+                "monte_carlo_pct": 17.21
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 83,
+              "avg_sum": 85.6,
+              "sum_std": 18.5,
+              "sum_range": "67〜104"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "zone_balanced": {
+            "mode_name": "数字帯バランス重視",
+            "numbers": [
+              1,
+              4,
+              16,
+              27,
+              29
+            ],
+            "bonus": 3,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率23.0%と高頻度。",
+            "reasons": {
+              "1": {
+                "score": 0.4969,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。平均間隔の3.0倍となる15回未出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.7332,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.9652,
+                  "lstm": 0.4184,
+                  "random": 0.4084,
+                  "pair": 0.5
+                },
+                "monte_carlo_pct": 24.51
+              },
+              "4": {
+                "score": 0.4418,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。前回の抽選でも出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.125,
+                  "cycle": 0.0,
+                  "rf": 0.0582,
+                  "lstm": 0.2298,
+                  "random": 0.7894,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 10.85
+              },
+              "16": {
+                "score": 0.5576,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し19回未出現（3.4倍の遅延）で出現期待が高い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.2727,
+                  "recent": 0.2727,
+                  "drought": 0.8332,
+                  "pull": 0.0,
+                  "consec": 0.375,
+                  "cycle": 1.0,
+                  "rf": 0.601,
+                  "lstm": 0.1445,
+                  "random": 0.6994,
+                  "pair": 0.6
+                },
+                "monte_carlo_pct": 22.89
+              },
+              "27": {
+                "score": 0.468,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率20.0%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5,
+                  "recent": 0.5,
+                  "drought": 0.2114,
+                  "pull": 0.1231,
+                  "consec": 0.75,
+                  "cycle": 0.2222,
+                  "rf": 0.1914,
+                  "lstm": 0.4156,
+                  "random": 0.7143,
+                  "pair": 0.6154
+                },
+                "monte_carlo_pct": 16.36
+              },
+              "29": {
+                "score": 0.5568,
+                "top_factor": "drought",
+                "reason_text": "平均4回間隔に対し15回未出現（3.9倍の遅延）で出現期待が高い。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6364,
+                  "recent": 0.6364,
+                  "drought": 0.9712,
+                  "pull": 0.0,
+                  "consec": 0.875,
+                  "cycle": 1.0,
+                  "rf": 0.4198,
+                  "lstm": 0.728,
+                  "random": 0.4675,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 30.68
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 77,
+              "avg_sum": 85.6,
+              "sum_std": 18.5,
+              "sum_range": "67〜104"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pair_heavy": {
+            "mode_name": "ペア重視",
+            "numbers": [
+              3,
+              12,
+              17,
+              27,
+              28
+            ],
+            "bonus": 20,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率22.0%と高頻度。平均間隔の4.0倍（15回）未出現。",
+            "reasons": {
+              "3": {
+                "score": 0.3945,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率35.4%と高く予測。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.6364,
+                  "recent": 0.6364,
+                  "drought": 0.2959,
+                  "pull": 0.0,
+                  "consec": 0.875,
+                  "cycle": 1.0,
+                  "rf": 0.8394,
+                  "lstm": 0.7904,
+                  "random": 0.2626,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 27.85
+              },
+              "12": {
+                "score": 0.4046,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.2356,
+                  "pull": 0.0,
+                  "consec": 0.125,
+                  "cycle": 1.0,
+                  "rf": 0.3218,
+                  "lstm": 0.3658,
+                  "random": 0.6114,
+                  "pair": 0.3333
+                },
+                "monte_carlo_pct": 17.02
+              },
+              "17": {
+                "score": 0.3607,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。RF予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3182,
+                  "recent": 0.3182,
+                  "drought": 0.0442,
+                  "pull": 0.3846,
+                  "consec": 0.25,
+                  "cycle": 0.0,
+                  "rf": 0.4364,
+                  "lstm": 0.4232,
+                  "random": 0.5473,
+                  "pair": 0.3636
+                },
+                "monte_carlo_pct": 14.09
+              },
+              "27": {
+                "score": 0.4203,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。28と連番。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5,
+                  "recent": 0.5,
+                  "drought": 0.2114,
+                  "pull": 0.1231,
+                  "consec": 0.75,
+                  "cycle": 0.2222,
+                  "rf": 0.1914,
+                  "lstm": 0.4156,
+                  "random": 0.5789,
+                  "pair": 0.4286
+                },
+                "monte_carlo_pct": 16.55
+              },
+              "28": {
+                "score": 0.6021,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約2回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5909,
+                  "recent": 0.5909,
+                  "drought": 0.2233,
+                  "pull": 0.1231,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.3476,
+                  "lstm": 0.6288,
+                  "random": 0.9184,
+                  "pair": 0.4286
+                },
+                "monte_carlo_pct": 23.65
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 87,
+              "avg_sum": 85.6,
+              "sum_std": 18.5,
+              "sum_range": "67〜104"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "ml_heavy": {
+            "mode_name": "AI(RF+LSTM)重視",
+            "numbers": [
+              1,
+              10,
+              17,
+              28,
+              31
+            ],
+            "bonus": 3,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率23.0%と高頻度。",
+            "reasons": {
+              "1": {
+                "score": 0.6074,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率40.7%と高く予測。LSTM予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3636,
+                  "drought": 0.7332,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.9652,
+                  "lstm": 0.4184,
+                  "random": 0.6063,
+                  "pair": 0.1429
+                },
+                "monte_carlo_pct": 28.59
+              },
+              "10": {
+                "score": 0.4332,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率16.5%と高く予測。LSTM予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.2273,
+                  "recent": 0.2273,
+                  "drought": 0.1083,
+                  "pull": 0.1846,
+                  "consec": 0.25,
+                  "cycle": 1.0,
+                  "rf": 0.3906,
+                  "lstm": 0.4463,
+                  "random": 0.4861,
+                  "pair": 0.5625
+                },
+                "monte_carlo_pct": 17.88
+              },
+              "17": {
+                "score": 0.3767,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率18.4%と高く予測。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3182,
+                  "recent": 0.3182,
+                  "drought": 0.0442,
+                  "pull": 0.3846,
+                  "consec": 0.25,
+                  "cycle": 0.0,
+                  "rf": 0.4364,
+                  "lstm": 0.4232,
+                  "random": 0.4885,
+                  "pair": 0.4667
+                },
+                "monte_carlo_pct": 15.88
+              },
+              "28": {
+                "score": 0.3867,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率23.6%と予測。RF予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5909,
+                  "recent": 0.5909,
+                  "drought": 0.2233,
+                  "pull": 0.1231,
+                  "consec": 0.75,
+                  "cycle": 1.0,
+                  "rf": 0.3476,
+                  "lstm": 0.6288,
+                  "random": 0.077,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 23.66
+              },
+              "31": {
+                "score": 0.7192,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率37.0%と高く予測。LSTM予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1706,
+                  "pull": 0.5385,
+                  "consec": 0.5,
+                  "cycle": 1.0,
+                  "rf": 0.8775,
+                  "lstm": 1.0,
+                  "random": 0.2268,
+                  "pair": 0.8889
+                },
+                "monte_carlo_pct": 37.36
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 87,
+              "avg_sum": 85.6,
+              "sum_std": 18.5,
+              "sum_range": "67〜104"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          }
+        }
+      },
+      "200": {
+        "label": "直近200回",
+        "range": "第1218回〜第1417回",
+        "draws": 200,
+        "modes": {
+          "balanced": {
+            "mode_name": "総合予想",
+            "numbers": [
+              1,
+              11,
+              18,
+              27,
+              30
+            ],
+            "bonus": 29,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率23.0%で上昇傾向。平均間隔の3.2倍（15回）未出現。",
+            "reasons": {
+              "1": {
+                "score": 0.4718,
+                "top_factor": "drought",
+                "reason_text": "平均5回間隔に対し15回未出現（3.1倍の遅延）で出現期待が高い。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5758,
+                  "recent": 0.4343,
+                  "drought": 0.9673,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.6464,
+                  "lstm": 0.3922,
+                  "random": 0.0529,
+                  "pair": 0.5185
+                },
+                "monte_carlo_pct": 24.71
+              },
+              "11": {
+                "score": 0.4701,
+                "top_factor": "freq",
+                "reason_text": "全200回中43回出現（21.5%）と高い出現頻度を記録。中帯(11-21)。",
+                "details": {
+                  "freq": 0.697,
+                  "recent": 0.4747,
+                  "drought": 0.0663,
+                  "pull": 0.5692,
+                  "consec": 0.3077,
+                  "cycle": 0.5,
+                  "rf": 0.1798,
+                  "lstm": 0.5308,
+                  "random": 0.7899,
+                  "pair": 0.2941
+                },
+                "monte_carlo_pct": 18.96
+              },
+              "18": {
+                "score": 0.3218,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率39.0%と高く予測。全期間出現率16.5%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3939,
+                  "recent": 0.2525,
+                  "drought": 0.2091,
+                  "pull": 0.1231,
+                  "consec": 0.4615,
+                  "cycle": 0.2222,
+                  "rf": 1.0,
+                  "lstm": 0.2696,
+                  "random": 0.0624,
+                  "pair": 0.4348
+                },
+                "monte_carlo_pct": 16.2
+              },
+              "27": {
+                "score": 0.2683,
+                "top_factor": "freq",
+                "reason_text": "全200回中35回出現（17.5%）と高い出現頻度を記録。LSTM予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.4848,
+                  "drought": 0.2308,
+                  "pull": 0.1231,
+                  "consec": 0.6154,
+                  "cycle": 0.2222,
+                  "rf": 0.3382,
+                  "lstm": 0.3689,
+                  "random": 0.1107,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 15.26
+              },
+              "30": {
+                "score": 0.4231,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。全期間出現率17.0%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4242,
+                  "recent": 0.3232,
+                  "drought": 0.3793,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.0,
+                  "lstm": 0.3366,
+                  "random": 0.6061,
+                  "pair": 0.3333
+                },
+                "monte_carlo_pct": 18.34
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 87,
+              "avg_sum": 82.3,
+              "sum_std": 19.4,
+              "sum_range": "63〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "frequency_heavy": {
+            "mode_name": "出現頻度重視",
+            "numbers": [
+              3,
+              4,
+              17,
+              28,
+              29
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "3": {
+                "score": 0.4744,
+                "top_factor": "freq",
+                "reason_text": "全200回中35回出現（17.5%）と高い出現頻度を記録。直近100回の出現率23.0%で上昇傾向。低帯(1-10)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.5758,
+                  "drought": 0.2733,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 0.3125,
+                  "rf": 0.575,
+                  "lstm": 0.5364,
+                  "random": 0.5898,
+                  "pair": 0.6111
+                },
+                "monte_carlo_pct": 18.48
+              },
+              "4": {
+                "score": 0.5465,
+                "top_factor": "freq",
+                "reason_text": "全200回中41回出現（20.5%）と高い出現頻度を記録。他の選出数字との相性も良好。低帯(1-10)。",
+                "details": {
+                  "freq": 0.6364,
+                  "recent": 0.4545,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.5385,
+                  "cycle": 0.0,
+                  "rf": 0.236,
+                  "lstm": 0.4745,
+                  "random": 0.9394,
+                  "pair": 0.625
+                },
+                "monte_carlo_pct": 20.1
+              },
+              "17": {
+                "score": 0.4581,
+                "top_factor": "freq",
+                "reason_text": "全200回中32回出現（16.0%）と高い出現頻度を記録。他の選出数字との相性も良好。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.3333,
+                  "drought": 0.0525,
+                  "pull": 0.3846,
+                  "consec": 0.2308,
+                  "cycle": 0.5,
+                  "rf": 0.5922,
+                  "lstm": 0.3398,
+                  "random": 0.8611,
+                  "pair": 0.5714
+                },
+                "monte_carlo_pct": 15.82
+              },
+              "28": {
+                "score": 0.3977,
+                "top_factor": "freq",
+                "reason_text": "全200回中36回出現（18.0%）と高い出現頻度を記録。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4848,
+                  "recent": 0.5556,
+                  "drought": 0.2286,
+                  "pull": 0.1231,
+                  "consec": 0.5385,
+                  "cycle": 1.0,
+                  "rf": 0.1934,
+                  "lstm": 0.569,
+                  "random": 0.2971,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 21.11
+              },
+              "29": {
+                "score": 0.6015,
+                "top_factor": "freq",
+                "reason_text": "全200回中40回出現（20.0%）と高い出現頻度を記録。平均間隔の3.2倍となる15回未出現。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6061,
+                  "recent": 0.6263,
+                  "drought": 0.9982,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.8296,
+                  "lstm": 0.6584,
+                  "random": 0.2387,
+                  "pair": 0.875
+                },
+                "monte_carlo_pct": 28.16
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 81,
+              "avg_sum": 82.3,
+              "sum_std": 19.4,
+              "sum_range": "63〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pull_heavy": {
+            "mode_name": "引っ張り重視",
+            "numbers": [
+              1,
+              11,
+              18,
+              22,
+              31
+            ],
+            "bonus": 21,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率20.5%と高頻度。前回も出現。",
+            "reasons": {
+              "1": {
+                "score": 0.4395,
+                "top_factor": "drought",
+                "reason_text": "平均5回間隔に対し15回未出現（3.1倍の遅延）で出現期待が高い。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5758,
+                  "recent": 0.4343,
+                  "drought": 0.9673,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.6464,
+                  "lstm": 0.3922,
+                  "random": 0.9254,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 18.18
+              },
+              "11": {
+                "score": 0.4796,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。中帯(11-21)。",
+                "details": {
+                  "freq": 0.697,
+                  "recent": 0.4747,
+                  "drought": 0.0663,
+                  "pull": 0.5692,
+                  "consec": 0.3077,
+                  "cycle": 0.5,
+                  "rf": 0.1798,
+                  "lstm": 0.5308,
+                  "random": 0.2895,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 22.28
+              },
+              "18": {
+                "score": 0.4114,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率39.0%と高く予測。他の選出数字との相性も良好。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3939,
+                  "recent": 0.2525,
+                  "drought": 0.2091,
+                  "pull": 0.1231,
+                  "consec": 0.4615,
+                  "cycle": 0.2222,
+                  "rf": 1.0,
+                  "lstm": 0.2696,
+                  "random": 0.7071,
+                  "pair": 0.6667
+                },
+                "monte_carlo_pct": 15.17
+              },
+              "22": {
+                "score": 0.4945,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.3636,
+                  "drought": 0.0,
+                  "pull": 0.8462,
+                  "consec": 0.5385,
+                  "cycle": 0.0,
+                  "rf": 0.0723,
+                  "lstm": 0.3337,
+                  "random": 0.5938,
+                  "pair": 0.4545
+                },
+                "monte_carlo_pct": 23.56
+              },
+              "31": {
+                "score": 0.6711,
+                "top_factor": "pull",
+                "reason_text": "直近5回中3回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1692,
+                  "pull": 0.5385,
+                  "consec": 0.4615,
+                  "cycle": 1.0,
+                  "rf": 0.7636,
+                  "lstm": 1.0,
+                  "random": 0.5246,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 30.41
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 83,
+              "avg_sum": 82.3,
+              "sum_std": 19.4,
+              "sum_range": "63〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "zone_balanced": {
+            "mode_name": "数字帯バランス重視",
+            "numbers": [
+              4,
+              9,
+              13,
+              24,
+              31
+            ],
+            "bonus": 29,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率23.0%で上昇傾向。平均間隔の3.2倍（15回）未出現。",
+            "reasons": {
+              "4": {
+                "score": 0.3268,
+                "top_factor": "freq",
+                "reason_text": "全200回中41回出現（20.5%）と高い出現頻度を記録。前回の抽選でも出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.6364,
+                  "recent": 0.4545,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.5385,
+                  "cycle": 0.0,
+                  "rf": 0.236,
+                  "lstm": 0.4745,
+                  "random": 0.4411,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 15.04
+              },
+              "9": {
+                "score": 0.4995,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。前回の抽選でも出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.2424,
+                  "recent": 0.2323,
+                  "drought": 0.0,
+                  "pull": 0.7385,
+                  "consec": 0.1538,
+                  "cycle": 0.0,
+                  "rf": 0.6437,
+                  "lstm": 0.1034,
+                  "random": 0.9413,
+                  "pair": 0.8889
+                },
+                "monte_carlo_pct": 11.6
+              },
+              "13": {
+                "score": 0.5036,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3939,
+                  "recent": 0.2525,
+                  "drought": 0.0507,
+                  "pull": 0.6154,
+                  "consec": 0.5385,
+                  "cycle": 0.5,
+                  "rf": 0.4511,
+                  "lstm": 0.27,
+                  "random": 0.7864,
+                  "pair": 0.6154
+                },
+                "monte_carlo_pct": 16.52
+              },
+              "24": {
+                "score": 0.3862,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率20.5%と高く予測。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 0.0606,
+                  "recent": 0.2929,
+                  "drought": 0.083,
+                  "pull": 0.4154,
+                  "consec": 0.0,
+                  "cycle": 0.1111,
+                  "rf": 0.5191,
+                  "lstm": 0.1575,
+                  "random": 0.8491,
+                  "pair": 0.3
+                },
+                "monte_carlo_pct": 8.95
+              },
+              "31": {
+                "score": 0.5864,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率26.5%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1692,
+                  "pull": 0.5385,
+                  "consec": 0.4615,
+                  "cycle": 1.0,
+                  "rf": 0.7636,
+                  "lstm": 1.0,
+                  "random": 0.146,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 30.07
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 81,
+              "avg_sum": 82.3,
+              "sum_std": 19.4,
+              "sum_range": "63〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pair_heavy": {
+            "mode_name": "ペア重視",
+            "numbers": [
+              1,
+              10,
+              20,
+              25,
+              27
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "1": {
+                "score": 0.4192,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。平均間隔の3.1倍となる15回未出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5758,
+                  "recent": 0.4343,
+                  "drought": 0.9673,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.6464,
+                  "lstm": 0.3922,
+                  "random": 0.0017,
+                  "pair": 0.625
+                },
+                "monte_carlo_pct": 22.76
+              },
+              "10": {
+                "score": 0.4513,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。RF予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.2121,
+                  "recent": 0.2222,
+                  "drought": 0.1248,
+                  "pull": 0.1846,
+                  "consec": 0.3077,
+                  "cycle": 0.06,
+                  "rf": 0.6037,
+                  "lstm": 0.2194,
+                  "random": 0.9419,
+                  "pair": 0.4167
+                },
+                "monte_carlo_pct": 11.31
+              },
+              "20": {
+                "score": 0.7006,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。平均間隔の2.9倍となる15回未出現。中帯(11-21)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.5455,
+                  "drought": 0.909,
+                  "pull": 0.0,
+                  "consec": 0.2308,
+                  "cycle": 1.0,
+                  "rf": 0.3101,
+                  "lstm": 0.4445,
+                  "random": 0.895,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 21.77
+              },
+              "25": {
+                "score": 0.3486,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。LSTM予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.4545,
+                  "drought": 0.0,
+                  "pull": 1.0,
+                  "consec": 0.4615,
+                  "cycle": 0.0,
+                  "rf": 0.3716,
+                  "lstm": 0.3807,
+                  "random": 0.61,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 17.3
+              },
+              "27": {
+                "score": 0.4896,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率17.5%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.4848,
+                  "drought": 0.2308,
+                  "pull": 0.1231,
+                  "consec": 0.6154,
+                  "cycle": 0.2222,
+                  "rf": 0.3382,
+                  "lstm": 0.3689,
+                  "random": 0.6941,
+                  "pair": 0.625
+                },
+                "monte_carlo_pct": 15.99
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 83,
+              "avg_sum": 82.3,
+              "sum_std": 19.4,
+              "sum_range": "63〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "ml_heavy": {
+            "mode_name": "AI(RF+LSTM)重視",
+            "numbers": [
+              1,
+              7,
+              20,
+              24,
+              25
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "1": {
+                "score": 0.6267,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率25.4%と高く予測。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5758,
+                  "recent": 0.4343,
+                  "drought": 0.9673,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.6464,
+                  "lstm": 0.3922,
+                  "random": 0.9881,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 22.93
+              },
+              "7": {
+                "score": 0.3606,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。RF予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.2424,
+                  "recent": 0.0808,
+                  "drought": 0.4459,
+                  "pull": 0.0,
+                  "consec": 0.0769,
+                  "cycle": 1.0,
+                  "rf": 0.232,
+                  "lstm": 0.1195,
+                  "random": 0.6826,
+                  "pair": 0.2727
+                },
+                "monte_carlo_pct": 12.52
+              },
+              "20": {
+                "score": 0.5498,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率17.8%と予測。RF予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.5455,
+                  "drought": 0.909,
+                  "pull": 0.0,
+                  "consec": 0.2308,
+                  "cycle": 1.0,
+                  "rf": 0.3101,
+                  "lstm": 0.4445,
+                  "random": 0.8348,
+                  "pair": 0.65
+                },
+                "monte_carlo_pct": 20.14
+              },
+              "24": {
+                "score": 0.2434,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率20.5%と高く予測。LSTM予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.0606,
+                  "recent": 0.2929,
+                  "drought": 0.083,
+                  "pull": 0.4154,
+                  "consec": 1.0,
+                  "cycle": 0.1111,
+                  "rf": 0.5191,
+                  "lstm": 0.1575,
+                  "random": 0.0576,
+                  "pair": 0.0714
+                },
+                "monte_carlo_pct": 12.84
+              },
+              "25": {
+                "score": 0.4429,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率14.8%と高く予測。LSTM予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3636,
+                  "recent": 0.4545,
+                  "drought": 0.0,
+                  "pull": 1.0,
+                  "consec": 0.4615,
+                  "cycle": 0.0,
+                  "rf": 0.3716,
+                  "lstm": 0.3807,
+                  "random": 0.6808,
+                  "pair": 0.6154
+                },
+                "monte_carlo_pct": 15.78
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 77,
+              "avg_sum": 82.3,
+              "sum_std": 19.4,
+              "sum_range": "63〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          }
+        }
+      },
+      "300": {
+        "label": "直近300回",
+        "range": "第1118回〜第1417回",
+        "draws": 300,
+        "modes": {
+          "balanced": {
+            "mode_name": "総合予想",
+            "numbers": [
+              4,
+              5,
+              21,
+              22,
+              31
+            ],
+            "bonus": 11,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率20.67%と高頻度。",
+            "reasons": {
+              "4": {
+                "score": 0.4242,
+                "top_factor": "freq",
+                "reason_text": "全300回中54回出現（18.0%）と高い出現頻度を記録。前回の抽選でも出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.5238,
+                  "cycle": 0.0,
+                  "rf": 0.4817,
+                  "lstm": 0.5236,
+                  "random": 0.9033,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 16.88
+              },
+              "5": {
+                "score": 0.4198,
+                "top_factor": "cycle",
+                "reason_text": "約3回周期で出現するパターンを検出、次の出現タイミングに該当。RF予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3714,
+                  "recent": 0.3271,
+                  "drought": 0.3003,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.6356,
+                  "lstm": 0.4764,
+                  "random": 0.2998,
+                  "pair": 0.234
+                },
+                "monte_carlo_pct": 18.06
+              },
+              "21": {
+                "score": 0.4484,
+                "top_factor": "freq",
+                "reason_text": "全300回中54回出現（18.0%）と高い出現頻度を記録。前回の抽選でも出現。中帯(11-21)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 1.0,
+                  "cycle": 0.0,
+                  "rf": 0.3946,
+                  "lstm": 0.6297,
+                  "random": 0.6635,
+                  "pair": 0.3462
+                },
+                "monte_carlo_pct": 15.8
+              },
+              "22": {
+                "score": 0.3361,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。全期間出現率15.33%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3429,
+                  "recent": 0.3194,
+                  "drought": 0.0,
+                  "pull": 0.8462,
+                  "consec": 0.2857,
+                  "cycle": 0.0,
+                  "rf": 0.1709,
+                  "lstm": 0.2848,
+                  "random": 0.6706,
+                  "pair": 0.25
+                },
+                "monte_carlo_pct": 13.12
+              },
+              "31": {
+                "score": 0.7,
+                "top_factor": "freq",
+                "reason_text": "全300回中69回出現（23.0%）と高い出現頻度を記録。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1414,
+                  "pull": 0.5385,
+                  "consec": 0.4286,
+                  "cycle": 1.0,
+                  "rf": 1.0,
+                  "lstm": 1.0,
+                  "random": 0.1849,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 30.64
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 83,
+              "avg_sum": 82.1,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "frequency_heavy": {
+            "mode_name": "出現頻度重視",
+            "numbers": [
+              1,
+              3,
+              20,
+              22,
+              27
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "1": {
+                "score": 0.6533,
+                "top_factor": "freq",
+                "reason_text": "全300回中54回出現（18.0%）と高い出現頻度を記録。平均間隔の3.1倍となる15回未出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.9609,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.6312,
+                  "lstm": 0.7594,
+                  "random": 0.9547,
+                  "pair": 0.75
+                },
+                "monte_carlo_pct": 23.34
+              },
+              "3": {
+                "score": 0.5606,
+                "top_factor": "freq",
+                "reason_text": "全300回中50回出現（16.67%）と高い出現頻度を記録。他の選出数字との相性も良好。低帯(1-10)。",
+                "details": {
+                  "freq": 0.4571,
+                  "recent": 0.5865,
+                  "drought": 0.2609,
+                  "pull": 0.0,
+                  "consec": 0.6667,
+                  "cycle": 0.3125,
+                  "rf": 0.5925,
+                  "lstm": 0.576,
+                  "random": 0.9498,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 18.27
+              },
+              "20": {
+                "score": 0.4792,
+                "top_factor": "freq",
+                "reason_text": "全300回中52回出現（17.33%）と高い出現頻度を記録。平均間隔の2.8倍となる15回未出現。中帯(11-21)。",
+                "details": {
+                  "freq": 0.5143,
+                  "recent": 0.5676,
+                  "drought": 0.8508,
+                  "pull": 0.0,
+                  "consec": 0.0952,
+                  "cycle": 0.0,
+                  "rf": 0.2976,
+                  "lstm": 0.5546,
+                  "random": 0.8435,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 18.57
+              },
+              "22": {
+                "score": 0.4147,
+                "top_factor": "freq",
+                "reason_text": "全300回中46回出現（15.33%）と高い出現頻度を記録。前回の抽選でも出現。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3429,
+                  "recent": 0.3194,
+                  "drought": 0.0,
+                  "pull": 0.8462,
+                  "consec": 0.2857,
+                  "cycle": 0.0,
+                  "rf": 0.1709,
+                  "lstm": 0.2848,
+                  "random": 0.953,
+                  "pair": 0.2344
+                },
+                "monte_carlo_pct": 13.01
+              },
+              "27": {
+                "score": 0.509,
+                "top_factor": "freq",
+                "reason_text": "全300回中56回出現（18.67%）と高い出現頻度を記録。直近100回の出現率20.0%で上昇傾向。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6286,
+                  "recent": 0.5301,
+                  "drought": 0.229,
+                  "pull": 0.1231,
+                  "consec": 0.4762,
+                  "cycle": 0.2222,
+                  "rf": 0.53,
+                  "lstm": 0.5896,
+                  "random": 0.6071,
+                  "pair": 0.5957
+                },
+                "monte_carlo_pct": 19.99
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 73,
+              "avg_sum": 82.1,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pull_heavy": {
+            "mode_name": "引っ張り重視",
+            "numbers": [
+              4,
+              11,
+              16,
+              25,
+              27
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "4": {
+                "score": 0.4671,
+                "top_factor": "pull",
+                "reason_text": "直近5回中1回出現しており、連続出現の勢いあり。全期間出現率18.0%と安定して高い。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.5238,
+                  "cycle": 0.0,
+                  "rf": 0.4817,
+                  "lstm": 0.5236,
+                  "random": 0.7658,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 21.33
+              },
+              "11": {
+                "score": 0.4553,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。全期間出現率20.67%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.8,
+                  "recent": 0.4737,
+                  "drought": 0.0633,
+                  "pull": 0.5692,
+                  "consec": 0.381,
+                  "cycle": 0.5,
+                  "rf": 0.6905,
+                  "lstm": 0.686,
+                  "random": 0.1443,
+                  "pair": 0.4722
+                },
+                "monte_carlo_pct": 24.68
+              },
+              "16": {
+                "score": 0.3511,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し19回未出現（3.3倍の遅延）で出現期待が高い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.4286,
+                  "recent": 0.3081,
+                  "drought": 1.0,
+                  "pull": 0.0,
+                  "consec": 0.2857,
+                  "cycle": 1.0,
+                  "rf": 0.2334,
+                  "lstm": 0.4258,
+                  "random": 0.4271,
+                  "pair": 0.2979
+                },
+                "monte_carlo_pct": 16.77
+              },
+              "25": {
+                "score": 0.6021,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4,
+                  "recent": 0.4699,
+                  "drought": 0.0,
+                  "pull": 1.0,
+                  "consec": 0.5238,
+                  "cycle": 0.0,
+                  "rf": 0.6095,
+                  "lstm": 0.3879,
+                  "random": 0.7077,
+                  "pair": 0.5
+                },
+                "monte_carlo_pct": 27.36
+              },
+              "27": {
+                "score": 0.3973,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率18.67%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6286,
+                  "recent": 0.5301,
+                  "drought": 0.229,
+                  "pull": 0.1231,
+                  "consec": 0.4762,
+                  "cycle": 0.2222,
+                  "rf": 0.53,
+                  "lstm": 0.5896,
+                  "random": 0.5221,
+                  "pair": 0.6957
+                },
+                "monte_carlo_pct": 15.7
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 83,
+              "avg_sum": 82.1,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "zone_balanced": {
+            "mode_name": "数字帯バランス重視",
+            "numbers": [
+              4,
+              11,
+              12,
+              29,
+              31
+            ],
+            "bonus": 16,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率16.33%と高頻度。平均間隔の3.3倍（19回）未出現。",
+            "reasons": {
+              "4": {
+                "score": 0.4598,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率18.0%と安定して高い。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.5238,
+                  "cycle": 0.0,
+                  "rf": 0.4817,
+                  "lstm": 0.5236,
+                  "random": 0.6393,
+                  "pair": 0.6458
+                },
+                "monte_carlo_pct": 15.15
+              },
+              "11": {
+                "score": 0.5154,
+                "top_factor": "freq",
+                "reason_text": "全300回中62回出現（20.67%）と高い出現頻度を記録。RF予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.8,
+                  "recent": 0.4737,
+                  "drought": 0.0633,
+                  "pull": 0.5692,
+                  "consec": 0.381,
+                  "cycle": 0.5,
+                  "rf": 0.6905,
+                  "lstm": 0.686,
+                  "random": 0.7344,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 20.78
+              },
+              "12": {
+                "score": 0.5615,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。11と連番。中帯(11-21)。",
+                "details": {
+                  "freq": 0.4571,
+                  "recent": 0.3835,
+                  "drought": 0.2566,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.1627,
+                  "lstm": 0.4737,
+                  "random": 0.8688,
+                  "pair": 0.4062
+                },
+                "monte_carlo_pct": 17.12
+              },
+              "29": {
+                "score": 0.5231,
+                "top_factor": "drought",
+                "reason_text": "平均5回間隔に対し15回未出現（3.0倍の遅延）で出現期待が高い。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6857,
+                  "recent": 0.6465,
+                  "drought": 0.9242,
+                  "pull": 0.0,
+                  "consec": 0.6667,
+                  "cycle": 1.0,
+                  "rf": 0.4768,
+                  "lstm": 0.6367,
+                  "random": 0.215,
+                  "pair": 0.5
+                },
+                "monte_carlo_pct": 26.29
+              },
+              "31": {
+                "score": 0.5589,
+                "top_factor": "freq",
+                "reason_text": "全300回中69回出現（23.0%）と高い出現頻度を記録。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1414,
+                  "pull": 0.5385,
+                  "consec": 0.4286,
+                  "cycle": 1.0,
+                  "rf": 1.0,
+                  "lstm": 1.0,
+                  "random": 0.0412,
+                  "pair": 0.8889
+                },
+                "monte_carlo_pct": 30.02
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 87,
+              "avg_sum": 82.1,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pair_heavy": {
+            "mode_name": "ペア重視",
+            "numbers": [
+              4,
+              7,
+              16,
+              21,
+              29
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "4": {
+                "score": 0.5802,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。前回の抽選でも出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.5238,
+                  "cycle": 0.0,
+                  "rf": 0.4817,
+                  "lstm": 0.5236,
+                  "random": 0.9714,
+                  "pair": 0.6154
+                },
+                "monte_carlo_pct": 16.73
+              },
+              "7": {
+                "score": 0.4777,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.2857,
+                  "recent": 0.0677,
+                  "drought": 0.4649,
+                  "pull": 0.0,
+                  "consec": 0.1429,
+                  "cycle": 1.0,
+                  "rf": 0.254,
+                  "lstm": 0.2754,
+                  "random": 0.8461,
+                  "pair": 0.4706
+                },
+                "monte_carlo_pct": 13.88
+              },
+              "16": {
+                "score": 0.5881,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。平均間隔の3.3倍となる19回未出現。中帯(11-21)。",
+                "details": {
+                  "freq": 0.4286,
+                  "recent": 0.3081,
+                  "drought": 1.0,
+                  "pull": 0.0,
+                  "consec": 0.2857,
+                  "cycle": 1.0,
+                  "rf": 0.2334,
+                  "lstm": 0.4258,
+                  "random": 0.9762,
+                  "pair": 0.4516
+                },
+                "monte_carlo_pct": 20.08
+              },
+              "21": {
+                "score": 0.5403,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.1905,
+                  "cycle": 0.0,
+                  "rf": 0.3946,
+                  "lstm": 0.6297,
+                  "random": 0.6973,
+                  "pair": 0.8056
+                },
+                "monte_carlo_pct": 15.57
+              },
+              "29": {
+                "score": 0.497,
+                "top_factor": "drought",
+                "reason_text": "平均5回間隔に対し15回未出現（3.0倍の遅延）で出現期待が高い。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6857,
+                  "recent": 0.6465,
+                  "drought": 0.9242,
+                  "pull": 0.0,
+                  "consec": 0.6667,
+                  "cycle": 1.0,
+                  "rf": 0.4768,
+                  "lstm": 0.6367,
+                  "random": 0.6633,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 25.22
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-2-1",
+              "sum": 77,
+              "avg_sum": 82.1,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "ml_heavy": {
+            "mode_name": "AI(RF+LSTM)重視",
+            "numbers": [
+              1,
+              5,
+              14,
+              27,
+              28
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "1": {
+                "score": 0.6377,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率20.5%と高く予測。LSTM予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5714,
+                  "recent": 0.4135,
+                  "drought": 0.9609,
+                  "pull": 0.0,
+                  "consec": 0.0,
+                  "cycle": 1.0,
+                  "rf": 0.6312,
+                  "lstm": 0.7594,
+                  "random": 0.599,
+                  "pair": 0.6591
+                },
+                "monte_carlo_pct": 24.52
+              },
+              "5": {
+                "score": 0.6009,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率20.6%と高く予測。LSTM予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3714,
+                  "recent": 0.3271,
+                  "drought": 0.3003,
+                  "pull": 0.0,
+                  "consec": 0.3333,
+                  "cycle": 1.0,
+                  "rf": 0.6356,
+                  "lstm": 0.4764,
+                  "random": 0.9251,
+                  "pair": 0.359
+                },
+                "monte_carlo_pct": 20.28
+              },
+              "14": {
+                "score": 0.6182,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率30.4%と高く予測。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.5429,
+                  "recent": 0.2369,
+                  "drought": 0.109,
+                  "pull": 0.2308,
+                  "consec": 0.2381,
+                  "cycle": 1.0,
+                  "rf": 0.9675,
+                  "lstm": 0.5381,
+                  "random": 0.552,
+                  "pair": 0.3158
+                },
+                "monte_carlo_pct": 25.59
+              },
+              "27": {
+                "score": 0.5534,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率17.5%と高く予測。LSTM予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6286,
+                  "recent": 0.5301,
+                  "drought": 0.229,
+                  "pull": 0.1231,
+                  "consec": 0.4762,
+                  "cycle": 0.2222,
+                  "rf": 0.53,
+                  "lstm": 0.5896,
+                  "random": 0.9497,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 18.86
+              },
+              "28": {
+                "score": 0.4836,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率17.7%と予測。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6,
+                  "recent": 0.5901,
+                  "drought": 0.2277,
+                  "pull": 0.1231,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.2623,
+                  "lstm": 0.5683,
+                  "random": 0.539,
+                  "pair": 0.4444
+                },
+                "monte_carlo_pct": 18.02
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 75,
+              "avg_sum": 82.1,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          }
+        }
+      },
+      "400": {
+        "label": "直近400回",
+        "range": "第1018回〜第1417回",
+        "draws": 400,
+        "modes": {
+          "balanced": {
+            "mode_name": "総合予想",
+            "numbers": [
+              5,
+              9,
+              11,
+              28,
+              30
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "5": {
+                "score": 0.4851,
+                "top_factor": "cycle",
+                "reason_text": "約3回周期で出現するパターンを検出、次の出現タイミングに該当。他の選出数字との相性も良好。低帯(1-10)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.3271,
+                  "drought": 0.2745,
+                  "pull": 0.0,
+                  "consec": 0.36,
+                  "cycle": 1.0,
+                  "rf": 0.2858,
+                  "lstm": 0.3731,
+                  "random": 0.8276,
+                  "pair": 0.7294
+                },
+                "monte_carlo_pct": 16.18
+              },
+              "9": {
+                "score": 0.327,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。低帯(1-10)。",
+                "details": {
+                  "freq": 0.3182,
+                  "recent": 0.2443,
+                  "drought": 0.0,
+                  "pull": 0.7385,
+                  "consec": 0.16,
+                  "cycle": 0.0,
+                  "rf": 0.5112,
+                  "lstm": 0.1604,
+                  "random": 0.5874,
+                  "pair": 0.3423
+                },
+                "monte_carlo_pct": 11.48
+              },
+              "11": {
+                "score": 0.4546,
+                "top_factor": "freq",
+                "reason_text": "全400回中76回出現（19.0%）と高い出現頻度を記録。他の選出数字との相性も良好。中帯(11-21)。",
+                "details": {
+                  "freq": 0.7727,
+                  "recent": 0.4737,
+                  "drought": 0.0563,
+                  "pull": 0.5692,
+                  "consec": 0.36,
+                  "cycle": 0.5,
+                  "rf": 0.1967,
+                  "lstm": 0.6907,
+                  "random": 0.2164,
+                  "pair": 0.7128
+                },
+                "monte_carlo_pct": 19.66
+              },
+              "28": {
+                "score": 0.464,
+                "top_factor": "freq",
+                "reason_text": "全400回中73回出現（18.25%）と高い出現頻度を記録。約2回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.7045,
+                  "recent": 0.5901,
+                  "drought": 0.2179,
+                  "pull": 0.1231,
+                  "consec": 0.6,
+                  "cycle": 1.0,
+                  "rf": 0.2237,
+                  "lstm": 0.669,
+                  "random": 0.5608,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 21.01
+              },
+              "30": {
+                "score": 0.3973,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。全期間出現率16.0%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5,
+                  "recent": 0.3533,
+                  "drought": 0.3327,
+                  "pull": 0.0,
+                  "consec": 0.76,
+                  "cycle": 1.0,
+                  "rf": 0.1556,
+                  "lstm": 0.428,
+                  "random": 0.5376,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 17.68
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 83,
+              "avg_sum": 81.8,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "frequency_heavy": {
+            "mode_name": "出現頻度重視",
+            "numbers": [
+              2,
+              13,
+              14,
+              25,
+              31
+            ],
+            "bonus": 28,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率22.0%で上昇傾向。",
+            "reasons": {
+              "2": {
+                "score": 0.4945,
+                "top_factor": "freq",
+                "reason_text": "全400回中67回出現（16.75%）と高い出現頻度を記録。他の選出数字との相性も良好。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5682,
+                  "recent": 0.0864,
+                  "drought": 0.1491,
+                  "pull": 0.1846,
+                  "consec": 0.6,
+                  "cycle": 0.06,
+                  "rf": 0.5479,
+                  "lstm": 0.494,
+                  "random": 0.9613,
+                  "pair": 0.4892
+                },
+                "monte_carlo_pct": 14.48
+              },
+              "13": {
+                "score": 0.5001,
+                "top_factor": "freq",
+                "reason_text": "全400回中71回出現（17.75%）と高い出現頻度を記録。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6591,
+                  "recent": 0.2481,
+                  "drought": 0.0517,
+                  "pull": 0.6154,
+                  "consec": 0.28,
+                  "cycle": 0.5,
+                  "rf": 0.3505,
+                  "lstm": 0.5186,
+                  "random": 0.5958,
+                  "pair": 0.5
+                },
+                "monte_carlo_pct": 18.56
+              },
+              "14": {
+                "score": 0.4848,
+                "top_factor": "freq",
+                "reason_text": "全400回中71回出現（17.75%）と高い出現頻度を記録。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6591,
+                  "recent": 0.2369,
+                  "drought": 0.1058,
+                  "pull": 0.2308,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.703,
+                  "lstm": 0.6383,
+                  "random": 0.166,
+                  "pair": 0.5828
+                },
+                "monte_carlo_pct": 19.92
+              },
+              "25": {
+                "score": 0.4681,
+                "top_factor": "freq",
+                "reason_text": "全400回中65回出現（16.25%）と高い出現頻度を記録。前回の抽選でも出現。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5227,
+                  "recent": 0.4699,
+                  "drought": 0.0,
+                  "pull": 1.0,
+                  "consec": 0.6,
+                  "cycle": 0.0,
+                  "rf": 0.8731,
+                  "lstm": 0.428,
+                  "random": 0.5717,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 18.35
+              },
+              "31": {
+                "score": 0.7917,
+                "top_factor": "freq",
+                "reason_text": "全400回中86回出現（21.5%）と高い出現頻度を記録。直近100回の出現率31.0%で上昇傾向。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1311,
+                  "pull": 0.5385,
+                  "consec": 0.28,
+                  "cycle": 1.0,
+                  "rf": 0.6769,
+                  "lstm": 1.0,
+                  "random": 0.7036,
+                  "pair": 0.8272
+                },
+                "monte_carlo_pct": 29.03
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 85,
+              "avg_sum": 81.8,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pull_heavy": {
+            "mode_name": "引っ張り重視",
+            "numbers": [
+              4,
+              11,
+              14,
+              21,
+              31
+            ],
+            "bonus": 25,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率20.0%で上昇傾向。前回も出現。",
+            "reasons": {
+              "4": {
+                "score": 0.538,
+                "top_factor": "pull",
+                "reason_text": "直近5回中1回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。低帯(1-10)。",
+                "details": {
+                  "freq": 0.6591,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.68,
+                  "cycle": 0.0,
+                  "rf": 0.284,
+                  "lstm": 0.5562,
+                  "random": 0.6698,
+                  "pair": 0.8586
+                },
+                "monte_carlo_pct": 21.43
+              },
+              "11": {
+                "score": 0.4145,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。全期間出現率19.0%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.7727,
+                  "recent": 0.4737,
+                  "drought": 0.0563,
+                  "pull": 0.5692,
+                  "consec": 0.36,
+                  "cycle": 0.5,
+                  "rf": 0.1967,
+                  "lstm": 0.6907,
+                  "random": 0.3713,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 22.88
+              },
+              "14": {
+                "score": 0.5482,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6591,
+                  "recent": 0.2369,
+                  "drought": 0.1058,
+                  "pull": 0.2308,
+                  "consec": 0.24,
+                  "cycle": 1.0,
+                  "rf": 0.703,
+                  "lstm": 0.6383,
+                  "random": 0.93,
+                  "pair": 0.7939
+                },
+                "monte_carlo_pct": 19.54
+              },
+              "21": {
+                "score": 0.4183,
+                "top_factor": "pull",
+                "reason_text": "直近5回中1回出現しており、連続出現の勢いあり。全期間出現率18.0%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6818,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.16,
+                  "cycle": 0.0,
+                  "rf": 0.2284,
+                  "lstm": 0.6597,
+                  "random": 0.3966,
+                  "pair": 0.3913
+                },
+                "monte_carlo_pct": 19.88
+              },
+              "31": {
+                "score": 0.6683,
+                "top_factor": "pull",
+                "reason_text": "直近5回中3回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1311,
+                  "pull": 0.5385,
+                  "consec": 0.28,
+                  "cycle": 1.0,
+                  "rf": 0.6769,
+                  "lstm": 1.0,
+                  "random": 0.6044,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 27.98
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-3-1",
+              "sum": 81,
+              "avg_sum": 81.8,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "zone_balanced": {
+            "mode_name": "数字帯バランス重視",
+            "numbers": [
+              5,
+              6,
+              20,
+              21,
+              31
+            ],
+            "bonus": 28,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率22.0%で上昇傾向。",
+            "reasons": {
+              "5": {
+                "score": 0.5547,
+                "top_factor": "cycle",
+                "reason_text": "約3回周期で出現するパターンを検出、次の出現タイミングに該当。全期間出現率15.5%と安定して高い。低帯(1-10)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.3271,
+                  "drought": 0.2745,
+                  "pull": 0.0,
+                  "consec": 0.36,
+                  "cycle": 1.0,
+                  "rf": 0.2858,
+                  "lstm": 0.3731,
+                  "random": 0.9581,
+                  "pair": 0.4035
+                },
+                "monte_carlo_pct": 16.72
+              },
+              "6": {
+                "score": 0.4647,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。5と連番。低帯(1-10)。",
+                "details": {
+                  "freq": 0.0909,
+                  "recent": 0.233,
+                  "drought": 0.1685,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.2574,
+                  "lstm": 0.0595,
+                  "random": 0.7634,
+                  "pair": 0.4848
+                },
+                "monte_carlo_pct": 10.78
+              },
+              "20": {
+                "score": 0.5268,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し15回未出現（2.6倍の遅延）で出現期待が高い。21と連番。中帯(11-21)。",
+                "details": {
+                  "freq": 0.4091,
+                  "recent": 0.5676,
+                  "drought": 0.7675,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 0.0,
+                  "rf": 0.1612,
+                  "lstm": 0.4695,
+                  "random": 0.807,
+                  "pair": 0.4687
+                },
+                "monte_carlo_pct": 14.15
+              },
+              "21": {
+                "score": 0.4536,
+                "top_factor": "freq",
+                "reason_text": "全400回中72回出現（18.0%）と高い出現頻度を記録。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6818,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.16,
+                  "cycle": 0.0,
+                  "rf": 0.2284,
+                  "lstm": 0.6597,
+                  "random": 0.9113,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 13.81
+              },
+              "31": {
+                "score": 0.69,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率21.5%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1311,
+                  "pull": 0.5385,
+                  "consec": 0.28,
+                  "cycle": 1.0,
+                  "rf": 0.6769,
+                  "lstm": 1.0,
+                  "random": 0.592,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 27.64
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-2-1",
+              "sum": 83,
+              "avg_sum": 81.8,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pair_heavy": {
+            "mode_name": "ペア重視",
+            "numbers": [
+              3,
+              13,
+              16,
+              23,
+              28
+            ],
+            "bonus": 29,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率23.0%で上昇傾向。平均間隔の2.9倍（15回）未出現。",
+            "reasons": {
+              "3": {
+                "score": 0.5491,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率18.5%と安定して高い。低帯(1-10)。",
+                "details": {
+                  "freq": 0.7273,
+                  "recent": 0.5865,
+                  "drought": 0.2739,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 0.3125,
+                  "rf": 0.2749,
+                  "lstm": 0.6417,
+                  "random": 0.6782,
+                  "pair": 0.6357
+                },
+                "monte_carlo_pct": 19.13
+              },
+              "13": {
+                "score": 0.5485,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率17.75%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6591,
+                  "recent": 0.2481,
+                  "drought": 0.0517,
+                  "pull": 0.6154,
+                  "consec": 0.28,
+                  "cycle": 0.5,
+                  "rf": 0.3505,
+                  "lstm": 0.5186,
+                  "random": 0.6656,
+                  "pair": 0.7647
+                },
+                "monte_carlo_pct": 17.62
+              },
+              "16": {
+                "score": 0.4389,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し19回未出現（3.4倍の遅延）で出現期待が高い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6136,
+                  "recent": 0.3081,
+                  "drought": 1.0,
+                  "pull": 0.0,
+                  "consec": 0.24,
+                  "cycle": 1.0,
+                  "rf": 0.1555,
+                  "lstm": 0.4726,
+                  "random": 0.7324,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 19.84
+              },
+              "23": {
+                "score": 0.5528,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。平均間隔の2.8倍となる16回未出現。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5682,
+                  "recent": 0.0526,
+                  "drought": 0.8116,
+                  "pull": 0.0,
+                  "consec": 0.36,
+                  "cycle": 1.0,
+                  "rf": 0.1526,
+                  "lstm": 0.2757,
+                  "random": 0.9172,
+                  "pair": 0.5
+                },
+                "monte_carlo_pct": 17.36
+              },
+              "28": {
+                "score": 0.4702,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約2回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.7045,
+                  "recent": 0.5901,
+                  "drought": 0.2179,
+                  "pull": 0.1231,
+                  "consec": 0.6,
+                  "cycle": 1.0,
+                  "rf": 0.2237,
+                  "lstm": 0.669,
+                  "random": 0.1619,
+                  "pair": 0.746
+                },
+                "monte_carlo_pct": 20.16
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 83,
+              "avg_sum": 81.8,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "ml_heavy": {
+            "mode_name": "AI(RF+LSTM)重視",
+            "numbers": [
+              3,
+              5,
+              14,
+              30,
+              31
+            ],
+            "bonus": 25,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率20.0%で上昇傾向。前回も出現。",
+            "reasons": {
+              "3": {
+                "score": 0.3971,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率18.3%と予測。RF予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.7273,
+                  "recent": 0.5865,
+                  "drought": 0.2739,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 0.3125,
+                  "rf": 0.2749,
+                  "lstm": 0.6417,
+                  "random": 0.3878,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 17.57
+              },
+              "5": {
+                "score": 0.4334,
+                "top_factor": "cycle",
+                "reason_text": "約3回周期で出現するパターンを検出、次の出現タイミングに該当。RF予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.4545,
+                  "recent": 0.3271,
+                  "drought": 0.2745,
+                  "pull": 0.0,
+                  "consec": 0.36,
+                  "cycle": 1.0,
+                  "rf": 0.2858,
+                  "lstm": 0.3731,
+                  "random": 0.6519,
+                  "pair": 0.2632
+                },
+                "monte_carlo_pct": 15.28
+              },
+              "14": {
+                "score": 0.5009,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率30.2%と高く予測。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6591,
+                  "recent": 0.2369,
+                  "drought": 0.1058,
+                  "pull": 0.2308,
+                  "consec": 0.24,
+                  "cycle": 1.0,
+                  "rf": 0.703,
+                  "lstm": 0.6383,
+                  "random": 0.0475,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 23.95
+              },
+              "30": {
+                "score": 0.4968,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率15.6%と予測。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5,
+                  "recent": 0.3533,
+                  "drought": 0.3327,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.1556,
+                  "lstm": 0.428,
+                  "random": 0.875,
+                  "pair": 0.6058
+                },
+                "monte_carlo_pct": 16.08
+              },
+              "31": {
+                "score": 0.637,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率22.8%と予測。RF予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 1.0,
+                  "drought": 0.1311,
+                  "pull": 0.5385,
+                  "consec": 0.28,
+                  "cycle": 1.0,
+                  "rf": 0.6769,
+                  "lstm": 1.0,
+                  "random": 0.0852,
+                  "pair": 1.0
+                },
+                "monte_carlo_pct": 30.42
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 83,
+              "avg_sum": 81.8,
+              "sum_std": 19.7,
+              "sum_range": "62〜102"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          }
+        }
+      },
+      "all": {
+        "label": "全期間",
+        "range": "第1回〜第1417回",
+        "draws": 1417,
+        "modes": {
+          "balanced": {
+            "mode_name": "総合予想",
+            "numbers": [
+              10,
+              11,
+              14,
+              21,
+              29
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "10": {
+                "score": 0.5272,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。全期間出現率16.44%と安定して高い。低帯(1-10)。",
+                "details": {
+                  "freq": 0.493,
+                  "recent": 0.2217,
+                  "drought": 0.1558,
+                  "pull": 0.1846,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.291,
+                  "lstm": 0.6081,
+                  "random": 0.9702,
+                  "pair": 0.3638
+                },
+                "monte_carlo_pct": 17.0
+              },
+              "11": {
+                "score": 0.5524,
+                "top_factor": "freq",
+                "reason_text": "全1417回中269回出現（18.98%）と高い出現頻度を記録。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 0.4737,
+                  "drought": 0.0598,
+                  "pull": 0.5692,
+                  "consec": 0.8085,
+                  "cycle": 0.5,
+                  "rf": 0.226,
+                  "lstm": 1.0,
+                  "random": 0.7607,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 22.95
+              },
+              "14": {
+                "score": 0.6125,
+                "top_factor": "freq",
+                "reason_text": "全1417回中250回出現（17.64%）と高い出現頻度を記録。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.7324,
+                  "recent": 0.2369,
+                  "drought": 0.1114,
+                  "pull": 0.2308,
+                  "consec": 0.4255,
+                  "cycle": 1.0,
+                  "rf": 0.4703,
+                  "lstm": 0.9102,
+                  "random": 0.8999,
+                  "pair": 0.8151
+                },
+                "monte_carlo_pct": 20.84
+              },
+              "21": {
+                "score": 0.4612,
+                "top_factor": "freq",
+                "reason_text": "全1417回中244回出現（17.22%）と高い出現頻度を記録。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6479,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.5106,
+                  "cycle": 0.0,
+                  "rf": 0.3101,
+                  "lstm": 0.8678,
+                  "random": 0.8007,
+                  "pair": 0.26
+                },
+                "monte_carlo_pct": 17.03
+              },
+              "29": {
+                "score": 0.589,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し15回未出現（2.4倍の遅延）で出現期待が高い。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3803,
+                  "recent": 0.6465,
+                  "drought": 0.7603,
+                  "pull": 0.0,
+                  "consec": 0.9149,
+                  "cycle": 1.0,
+                  "rf": 0.7964,
+                  "lstm": 0.4929,
+                  "random": 0.5709,
+                  "pair": 0.6449
+                },
+                "monte_carlo_pct": 22.93
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-3-1",
+              "sum": 85,
+              "avg_sum": 81.0,
+              "sum_std": 18.8,
+              "sum_range": "62〜100"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "frequency_heavy": {
+            "mode_name": "出現頻度重視",
+            "numbers": [
+              4,
+              10,
+              17,
+              23,
+              27
+            ],
+            "bonus": 11,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率18.98%と高頻度。",
+            "reasons": {
+              "4": {
+                "score": 0.4263,
+                "top_factor": "freq",
+                "reason_text": "全1417回中229回出現（16.16%）と高い出現頻度を記録。前回の抽選でも出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.4366,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.617,
+                  "cycle": 0.0,
+                  "rf": 0.5722,
+                  "lstm": 0.4995,
+                  "random": 0.6333,
+                  "pair": 0.2597
+                },
+                "monte_carlo_pct": 15.64
+              },
+              "10": {
+                "score": 0.4181,
+                "top_factor": "freq",
+                "reason_text": "全1417回中233回出現（16.44%）と高い出現頻度を記録。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.493,
+                  "recent": 0.2217,
+                  "drought": 0.1558,
+                  "pull": 0.1846,
+                  "consec": 0.617,
+                  "cycle": 1.0,
+                  "rf": 0.291,
+                  "lstm": 0.6081,
+                  "random": 0.3891,
+                  "pair": 0.3201
+                },
+                "monte_carlo_pct": 17.4
+              },
+              "17": {
+                "score": 0.4392,
+                "top_factor": "freq",
+                "reason_text": "全1417回中225回出現（15.88%）と高い出現頻度を記録。直近100回の出現率16.0%で上昇傾向。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3803,
+                  "recent": 0.342,
+                  "drought": 0.05,
+                  "pull": 0.3846,
+                  "consec": 0.617,
+                  "cycle": 0.5,
+                  "rf": 0.3696,
+                  "lstm": 0.4071,
+                  "random": 0.836,
+                  "pair": 0.2548
+                },
+                "monte_carlo_pct": 14.39
+              },
+              "23": {
+                "score": 0.4687,
+                "top_factor": "freq",
+                "reason_text": "全1417回中235回出現（16.58%）と高い出現頻度を記録。平均間隔の2.7倍となる16回未出現。高帯(22-31)。",
+                "details": {
+                  "freq": 0.5211,
+                  "recent": 0.0526,
+                  "drought": 0.8506,
+                  "pull": 0.0,
+                  "consec": 0.5745,
+                  "cycle": 1.0,
+                  "rf": 0.1181,
+                  "lstm": 0.5051,
+                  "random": 0.6503,
+                  "pair": 0.1127
+                },
+                "monte_carlo_pct": 17.89
+              },
+              "27": {
+                "score": 0.4918,
+                "top_factor": "freq",
+                "reason_text": "全1417回中244回出現（17.22%）と高い出現頻度を記録。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.6479,
+                  "recent": 0.5301,
+                  "drought": 0.2197,
+                  "pull": 0.1231,
+                  "consec": 0.7234,
+                  "cycle": 1.0,
+                  "rf": 0.2325,
+                  "lstm": 0.683,
+                  "random": 0.483,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 20.73
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 81,
+              "avg_sum": 81.0,
+              "sum_std": 18.8,
+              "sum_range": "62〜100"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pull_heavy": {
+            "mode_name": "引っ張り重視",
+            "numbers": [
+              3,
+              11,
+              18,
+              25,
+              28
+            ],
+            "bonus": 31,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率31.0%で上昇傾向。",
+            "reasons": {
+              "3": {
+                "score": 0.5016,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約1回周期のタイミング。低帯(1-10)。",
+                "details": {
+                  "freq": 0.5775,
+                  "recent": 0.5865,
+                  "drought": 0.2663,
+                  "pull": 0.0,
+                  "consec": 1.0,
+                  "cycle": 1.0,
+                  "rf": 0.351,
+                  "lstm": 0.7416,
+                  "random": 0.8761,
+                  "pair": 0.6917
+                },
+                "monte_carlo_pct": 16.44
+              },
+              "11": {
+                "score": 0.5968,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。他の選出数字との相性も良好。中帯(11-21)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 0.4737,
+                  "drought": 0.0598,
+                  "pull": 0.5692,
+                  "consec": 0.8085,
+                  "cycle": 0.5,
+                  "rf": 0.226,
+                  "lstm": 1.0,
+                  "random": 0.5998,
+                  "pair": 0.7629
+                },
+                "monte_carlo_pct": 24.18
+              },
+              "18": {
+                "score": 0.4782,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3803,
+                  "recent": 0.203,
+                  "drought": 0.2018,
+                  "pull": 0.1231,
+                  "consec": 0.6809,
+                  "cycle": 1.0,
+                  "rf": 0.7069,
+                  "lstm": 0.3635,
+                  "random": 0.8089,
+                  "pair": 0.7298
+                },
+                "monte_carlo_pct": 16.19
+              },
+              "25": {
+                "score": 0.5862,
+                "top_factor": "pull",
+                "reason_text": "直近5回中2回出現しており、連続出現の勢いあり。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3662,
+                  "recent": 0.4699,
+                  "drought": 0.0,
+                  "pull": 1.0,
+                  "consec": 0.8511,
+                  "cycle": 0.0,
+                  "rf": 0.4088,
+                  "lstm": 0.4101,
+                  "random": 0.6958,
+                  "pair": 0.3458
+                },
+                "monte_carlo_pct": 25.4
+              },
+              "28": {
+                "score": 0.4313,
+                "top_factor": "cycle",
+                "reason_text": "約2回周期で出現するパターンを検出、次の出現タイミングに該当。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4085,
+                  "recent": 0.5901,
+                  "drought": 0.2031,
+                  "pull": 0.1231,
+                  "consec": 0.8723,
+                  "cycle": 1.0,
+                  "rf": 0.1655,
+                  "lstm": 0.5647,
+                  "random": 0.944,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 15.63
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 85,
+              "avg_sum": 81.0,
+              "sum_std": 18.8,
+              "sum_range": "62〜100"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "zone_balanced": {
+            "mode_name": "数字帯バランス重視",
+            "numbers": [
+              8,
+              11,
+              16,
+              19,
+              29
+            ],
+            "bonus": 28,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率22.0%で上昇傾向。",
+            "reasons": {
+              "8": {
+                "score": 0.4251,
+                "top_factor": "cycle",
+                "reason_text": "約1回周期で出現するパターンを検出、次の出現タイミングに該当。平均間隔の2.0倍となる14回未出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.0563,
+                  "recent": 0.0,
+                  "drought": 0.6343,
+                  "pull": 0.0,
+                  "consec": 0.5106,
+                  "cycle": 1.0,
+                  "rf": 0.1628,
+                  "lstm": 0.0299,
+                  "random": 0.771,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 13.13
+              },
+              "11": {
+                "score": 0.5967,
+                "top_factor": "freq",
+                "reason_text": "全1417回中269回出現（18.98%）と高い出現頻度を記録。他の選出数字との相性も良好。中帯(11-21)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 0.4737,
+                  "drought": 0.0598,
+                  "pull": 0.5692,
+                  "consec": 0.8085,
+                  "cycle": 0.5,
+                  "rf": 0.226,
+                  "lstm": 1.0,
+                  "random": 0.6254,
+                  "pair": 0.8388
+                },
+                "monte_carlo_pct": 21.36
+              },
+              "16": {
+                "score": 0.6219,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し19回未出現（3.2倍の遅延）で出現期待が高い。約1回周期のタイミング。中帯(11-21)。",
+                "details": {
+                  "freq": 0.493,
+                  "recent": 0.3081,
+                  "drought": 1.0,
+                  "pull": 0.0,
+                  "consec": 0.4468,
+                  "cycle": 1.0,
+                  "rf": 0.2836,
+                  "lstm": 0.459,
+                  "random": 0.7976,
+                  "pair": 0.5196
+                },
+                "monte_carlo_pct": 21.53
+              },
+              "19": {
+                "score": 0.5012,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率17.36%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.6761,
+                  "recent": 0.1353,
+                  "drought": 0.276,
+                  "pull": 0.0,
+                  "consec": 0.8298,
+                  "cycle": 0.2778,
+                  "rf": 0.3092,
+                  "lstm": 0.6431,
+                  "random": 0.6498,
+                  "pair": 0.8187
+                },
+                "monte_carlo_pct": 15.34
+              },
+              "29": {
+                "score": 0.679,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し15回未出現（2.4倍の遅延）で出現期待が高い。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3803,
+                  "recent": 0.6465,
+                  "drought": 0.7603,
+                  "pull": 0.0,
+                  "consec": 0.9149,
+                  "cycle": 1.0,
+                  "rf": 0.7964,
+                  "lstm": 0.4929,
+                  "random": 0.7901,
+                  "pair": 0.6793
+                },
+                "monte_carlo_pct": 24.1
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-3-1",
+              "sum": 83,
+              "avg_sum": 81.0,
+              "sum_std": 18.8,
+              "sum_range": "62〜100"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "pair_heavy": {
+            "mode_name": "ペア重視",
+            "numbers": [
+              2,
+              4,
+              17,
+              29,
+              31
+            ],
+            "bonus": 14,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。出現率17.64%と高頻度。",
+            "reasons": {
+              "2": {
+                "score": 0.4969,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。低帯(1-10)。",
+                "details": {
+                  "freq": 0.6056,
+                  "recent": 0.0864,
+                  "drought": 0.1611,
+                  "pull": 0.1846,
+                  "consec": 0.9149,
+                  "cycle": 0.0,
+                  "rf": 0.4684,
+                  "lstm": 0.5615,
+                  "random": 0.8867,
+                  "pair": 0.378
+                },
+                "monte_carlo_pct": 15.47
+              },
+              "4": {
+                "score": 0.5478,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。前回の抽選でも出現。低帯(1-10)。",
+                "details": {
+                  "freq": 0.4366,
+                  "recent": 0.4135,
+                  "drought": 0.0,
+                  "pull": 0.6154,
+                  "consec": 0.617,
+                  "cycle": 0.0,
+                  "rf": 0.5722,
+                  "lstm": 0.4995,
+                  "random": 0.8348,
+                  "pair": 0.621
+                },
+                "monte_carlo_pct": 15.49
+              },
+              "17": {
+                "score": 0.5129,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3803,
+                  "recent": 0.342,
+                  "drought": 0.05,
+                  "pull": 0.3846,
+                  "consec": 0.617,
+                  "cycle": 0.5,
+                  "rf": 0.3696,
+                  "lstm": 0.4071,
+                  "random": 0.803,
+                  "pair": 0.5532
+                },
+                "monte_carlo_pct": 14.62
+              },
+              "29": {
+                "score": 0.4325,
+                "top_factor": "drought",
+                "reason_text": "平均6回間隔に対し15回未出現（2.4倍の遅延）で出現期待が高い。約1回周期のタイミング。高帯(22-31)。",
+                "details": {
+                  "freq": 0.3803,
+                  "recent": 0.6465,
+                  "drought": 0.7603,
+                  "pull": 0.0,
+                  "consec": 0.9149,
+                  "cycle": 1.0,
+                  "rf": 0.7964,
+                  "lstm": 0.4929,
+                  "random": 0.4403,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 23.64
+              },
+              "31": {
+                "score": 0.61,
+                "top_factor": "pair",
+                "reason_text": "選出済みの他の数字との同時出現回数が多く、相性が良い。全期間出現率18.21%と安定して高い。高帯(22-31)。",
+                "details": {
+                  "freq": 0.8451,
+                  "recent": 1.0,
+                  "drought": 0.115,
+                  "pull": 0.5385,
+                  "consec": 0.1702,
+                  "cycle": 1.0,
+                  "rf": 0.4326,
+                  "lstm": 0.7543,
+                  "random": 0.4922,
+                  "pair": 0.7742
+                },
+                "monte_carlo_pct": 22.56
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "2-1-2",
+              "sum": 83,
+              "avg_sum": 81.0,
+              "sum_std": 18.8,
+              "sum_range": "62〜100"
+            },
+            "match_count": null,
+            "matched_numbers": null,
+            "bonus_matched": null
+          },
+          "ml_heavy": {
+            "mode_name": "AI(RF+LSTM)重視",
+            "numbers": [
+              2,
+              11,
+              17,
+              24,
+              31
+            ],
+            "bonus": 29,
+            "bonus_reason": "本数字5個に次ぐ総合スコアで選出。直近100回の出現率23.0%で上昇傾向。平均間隔の2.4倍（15回）未出現。",
+            "reasons": {
+              "2": {
+                "score": 0.495,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率21.5%と高く予測。LSTM予測でも高評価。低帯(1-10)。",
+                "details": {
+                  "freq": 0.6056,
+                  "recent": 0.0864,
+                  "drought": 0.1611,
+                  "pull": 0.1846,
+                  "consec": 0.9149,
+                  "cycle": 0.0,
+                  "rf": 0.4684,
+                  "lstm": 0.5615,
+                  "random": 0.7394,
+                  "pair": 0.6952
+                },
+                "monte_carlo_pct": 16.22
+              },
+              "11": {
+                "score": 0.4144,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率18.4%と予測。全期間出現率18.98%と安定して高い。中帯(11-21)。",
+                "details": {
+                  "freq": 1.0,
+                  "recent": 0.4737,
+                  "drought": 0.0598,
+                  "pull": 0.5692,
+                  "consec": 0.8085,
+                  "cycle": 0.5,
+                  "rf": 0.226,
+                  "lstm": 1.0,
+                  "random": 0.0342,
+                  "pair": 0.0
+                },
+                "monte_carlo_pct": 22.47
+              },
+              "17": {
+                "score": 0.4976,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率18.9%と高く予測。LSTM予測でも高評価。中帯(11-21)。",
+                "details": {
+                  "freq": 0.3803,
+                  "recent": 0.342,
+                  "drought": 0.05,
+                  "pull": 0.3846,
+                  "consec": 0.617,
+                  "cycle": 0.5,
+                  "rf": 0.3696,
+                  "lstm": 0.4071,
+                  "random": 0.9487,
+                  "pair": 0.2582
+                },
+                "monte_carlo_pct": 15.39
+              },
+              "24": {
+                "score": 0.6901,
+                "top_factor": "rf",
+                "reason_text": "ランダムフォレストが出現確率35.2%と高く予測。LSTM予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.4225,
+                  "recent": 0.3194,
+                  "drought": 0.1015,
+                  "pull": 0.4154,
+                  "consec": 0.8085,
+                  "cycle": 1.0,
+                  "rf": 1.0,
+                  "lstm": 0.5945,
+                  "random": 0.7388,
+                  "pair": 0.2343
+                },
+                "monte_carlo_pct": 27.21
+              },
+              "31": {
+                "score": 0.5111,
+                "top_factor": "lstm",
+                "reason_text": "LSTMが時系列パターンから出現確率17.1%と予測。RF予測でも高評価。高帯(22-31)。",
+                "details": {
+                  "freq": 0.8451,
+                  "recent": 1.0,
+                  "drought": 0.115,
+                  "pull": 0.5385,
+                  "consec": 0.1702,
+                  "cycle": 1.0,
+                  "rf": 0.4326,
+                  "lstm": 0.7543,
+                  "random": 0.0895,
+                  "pair": 0.8502
+                },
+                "monte_carlo_pct": 23.9
+              }
+            },
+            "metrics": {
+              "odd_even": "3:2",
+              "zones": "1-2-2",
+              "sum": 85,
               "avg_sum": 81.0,
               "sum_std": 18.8,
               "sum_range": "62〜100"
